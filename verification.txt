@@ -1,0 +1,15 @@
+K(2,5) minus one edge: n=7, m=9, degrees=[5, 4, 2, 2, 2, 2, 1]
+  aggregate=27 > 21; witness needs 10, capacity=9
+K(2,6): n=8, m=12, degrees=[6, 6, 2, 2, 2, 2, 2, 2]
+  aggregate=36 > 28; witness needs 15, capacity=12
+Triangle construction: n=9, m=15, degrees=[6, 6, 6, 2, 2, 2, 2, 2, 2]
+  aggregate=45 > 36; witness needs 15, capacity=12
+
+Exhaustive labelled graph enumeration:
+n | all graphs | satisfying hypotheses | counterexamples
+3 | 8 | 0 | 0
+4 | 64 | 21 | 0
+5 | 1024 | 512 | 0
+6 | 32768 | 21207 | 0
+
+PASS: all examples and minimum-order checks verified.
