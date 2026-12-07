@@ -43,4 +43,4 @@ python verify.py
 
 ## Scope and priority
 
-This note concerns only Conjecture 1(a); it does not claim to resolve part (b). In particular, Kok's Proposition 1 and its proof already explicitly rule out one-round completion of $K_{2,6}$. Its use here identifies an inconsistency between that result and the conjecture. A targeted literature search on 7 December 2026 did not identify an independent earlier disproof, but publication priority has not been established. This is a research note, not a peer-reviewed publication.
+This note concerns only Conjecture 1(a); it does not claim to resolve part (b). In particular, Kok's Proposition 1 and its proof already explicitly rule out one-round completion of $K_{2,6}$. Its use here identifies an inconsistency between that result and the conjecture. 
